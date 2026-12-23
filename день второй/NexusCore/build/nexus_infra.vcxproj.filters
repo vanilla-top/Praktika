@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\vania\OneDrive\Desktop\практика\день второй\NexusCore\src\infra\ConsoleLogger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\vania\OneDrive\Desktop\практика\день второй\NexusCore\src\infra\SyncEventBus.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\vania\OneDrive\Desktop\практика\день второй\NexusCore\src\infra\InMemoryDeviceRepo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\vania\OneDrive\Desktop\практика\день второй\NexusCore\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{AEFE5CF6-3CBB-3CC9-A314-2E15E78A6EBE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

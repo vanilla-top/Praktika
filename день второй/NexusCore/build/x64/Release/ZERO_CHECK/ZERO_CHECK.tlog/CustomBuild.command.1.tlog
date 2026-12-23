@@ -1,0 +1,10 @@
+^C:\USERS\VANIA\ONEDRIVE\DESKTOP\ПРАКТИКА\ДЕНЬ ВТОРОЙ\NEXUSCORE\BUILD\CMAKEFILES\F2DFCFF82B441612E97930B60EBA5C2C\GENERATE.STAMP.RULE
+setlocal
+C:\Users\vania\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin\cmake.exe "-SC:/Users/vania/OneDrive/Desktop/практика/день второй/NexusCore" "-BC:/Users/vania/OneDrive/Desktop/практика/день второй/NexusCore/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/vania/OneDrive/Desktop/практика/день второй/NexusCore/build/NexusCore.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,6 @@
+C:/Users/vania/OneDrive/Desktop/практика/день второй/NexusCore/build/CMakeFiles/nexus_infra.dir
+C:/Users/vania/OneDrive/Desktop/практика/день второй/NexusCore/build/CMakeFiles/nexus_services.dir
+C:/Users/vania/OneDrive/Desktop/практика/день второй/NexusCore/build/CMakeFiles/nexus_plugins.dir
+C:/Users/vania/OneDrive/Desktop/практика/день второй/NexusCore/build/CMakeFiles/nexus_app.dir
+C:/Users/vania/OneDrive/Desktop/практика/день второй/NexusCore/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/vania/OneDrive/Desktop/практика/день второй/NexusCore/build/CMakeFiles/ZERO_CHECK.dir
