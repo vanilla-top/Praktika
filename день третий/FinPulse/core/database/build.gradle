@@ -1,0 +1,13 @@
+plugins {
+ alias(libs.plugins.lib)
+ alias(libs.plugins.k0)
+ alias(libs.plugins.k4)
+}
+apply from: rootProject.file('gradle/android.gradle')
+
+dependencies {
+ api project(':core:model')
+ api libs.room
+ api libs.rp
+ kapt libs.rc
+}

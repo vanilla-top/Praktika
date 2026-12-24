@@ -1,0 +1,13 @@
+plugins {
+ alias(libs.plugins.lib)
+ alias(libs.plugins.k0)
+ alias(libs.plugins.k3)
+}
+apply from: rootProject.file('gradle/android.gradle')
+
+dependencies {
+ api project(':core:model')
+ api libs.retro
+ api libs.http
+ api libs.json
+}

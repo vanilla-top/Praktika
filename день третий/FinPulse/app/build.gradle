@@ -1,0 +1,44 @@
+plugins {
+ alias(libs.plugins.app)
+ alias(libs.plugins.k0)
+ alias(libs.plugins.k2)
+ alias(libs.plugins.k3)
+ alias(libs.plugins.k4)
+ alias(libs.plugins.di)
+}
+apply from: rootProject.file('gradle/android.gradle')
+android.buildFeatures.compose = true
+dependencies {
+ implementation project(':core:model')
+ implementation project(':core:database')
+ implementation project(':core:network')
+ implementation project(':core:ui')
+ implementation project(':feature:dashboard')
+ implementation project(':feature:transactions')
+ implementation project(':feature:budgets')
+ implementation project(':feature:analytics')
+ implementation project(':feature:settings')
+ implementation libs.activity
+ implementation libs.nav
+ implementation libs.work
+ implementation libs.store
+ implementation libs.hilt
+ kapt libs.hc
+ implementation libs.life
+}
+android {
+ buildTypes {
+  standalone { initWith release; signingConfig signingConfigs.debug; matchingFallbacks = ['release'] }
+  perf {
+   initWith release
+   applicationIdSuffix ".perf"
+   signingConfig signingConfigs.debug
+   matchingFallbacks = ['release']
+  }
+ }
+ sourceSets {
+  standalone.java.srcDir 'src/normal/java'
+  debug.java.srcDir 'src/normal/java'
+  release.java.srcDir 'src/normal/java'
+ }
+}

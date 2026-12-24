@@ -1,0 +1,10 @@
+plugins {
+ alias(libs.plugins.app) apply false
+ alias(libs.plugins.lib) apply false
+ alias(libs.plugins.k0) apply false
+ alias(libs.plugins.k1) apply false
+ alias(libs.plugins.k2) apply false
+ alias(libs.plugins.k3) apply false
+ alias(libs.plugins.k4) apply false
+ alias(libs.plugins.di) apply false
+}

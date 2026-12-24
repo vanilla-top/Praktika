@@ -1,0 +1,18 @@
+plugins {
+ alias(libs.plugins.k1)
+ alias(libs.plugins.k3)
+}
+
+
+dependencies {
+
+ api libs.json
+ testImplementation libs.test
+}
+java { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
+tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach { kotlinOptions.jvmTarget = '17' }
+
+if (System.getProperty('os.name').startsWith('Windows') && rootDir.path.find(/[^\x00-\x7F]/)) {
+    def workspace = Integer.toHexString(rootDir.canonicalPath.hashCode())
+    layout.buildDirectory.set(new File(gradle.gradleUserHomeDir, "finpulse/$workspace/model"))
+}

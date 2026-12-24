@@ -1,0 +1,15 @@
+plugins {
+ alias(libs.plugins.lib)
+ alias(libs.plugins.k0)
+ alias(libs.plugins.k2)
+}
+apply from: rootProject.file('gradle/android.gradle')
+android.buildFeatures.compose = true
+dependencies {
+ api project(':core:model')
+ api libs.compose
+ api libs.icons
+ api libs.paging
+ api libs.life
+}
+dependencies { api libs.baseui }
