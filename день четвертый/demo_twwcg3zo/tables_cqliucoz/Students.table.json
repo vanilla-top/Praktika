@@ -1,0 +1,140 @@
+{
+  "schema": {
+    "id": {
+      "type": "INT",
+      "pk": true
+    },
+    "name": {
+      "type": "STR",
+      "not_null": true
+    },
+    "group": {
+      "type": "STR"
+    },
+    "active": {
+      "type": "BOOL"
+    }
+  },
+  "rows": [
+    {
+      "id": 1,
+      "name": "Анна",
+      "group": "ИС-23",
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "Иван",
+      "group": "ИС-21",
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "Ольга",
+      "group": "ИС-22",
+      "active": true
+    },
+    {
+      "id": 4,
+      "name": "Олег",
+      "group": "ИС-21",
+      "active": true
+    },
+    {
+      "id": 5,
+      "name": "Мария",
+      "group": "ИС-22",
+      "active": true
+    },
+    {
+      "id": 6,
+      "name": "Илья",
+      "group": "ИС-21",
+      "active": true
+    },
+    {
+      "id": 7,
+      "name": "Дарья",
+      "group": "ИС-22",
+      "active": true
+    },
+    {
+      "id": 8,
+      "name": "Пётр",
+      "group": "ИС-21",
+      "active": true
+    },
+    {
+      "id": 9,
+      "name": "Елена",
+      "group": "ИС-22",
+      "active": true
+    },
+    {
+      "id": 10,
+      "name": "Павел",
+      "group": "ИС-21",
+      "active": true
+    },
+    {
+      "id": 11,
+      "name": "Вера",
+      "group": "ИС-22",
+      "active": true
+    },
+    {
+      "id": 12,
+      "name": "Тимур",
+      "group": "ИС-21",
+      "active": true
+    },
+    {
+      "id": 13,
+      "name": "Алиса",
+      "group": "ИС-22",
+      "active": true
+    },
+    {
+      "id": 14,
+      "name": "Егор",
+      "group": "ИС-21",
+      "active": true
+    },
+    {
+      "id": 15,
+      "name": "Софья",
+      "group": "ИС-22",
+      "active": true
+    },
+    {
+      "id": 16,
+      "name": "Лев",
+      "group": "ИС-21",
+      "active": true
+    },
+    {
+      "id": 17,
+      "name": "Юлия",
+      "group": "ИС-22",
+      "active": true
+    },
+    {
+      "id": 18,
+      "name": "Артём",
+      "group": "ИС-21",
+      "active": true
+    },
+    {
+      "id": 19,
+      "name": "Нина",
+      "group": "ИС-22",
+      "active": true
+    },
+    {
+      "id": 20,
+      "name": "Роман",
+      "group": "ИС-21",
+      "active": true
+    }
+  ]
+}
